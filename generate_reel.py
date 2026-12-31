@@ -75,7 +75,7 @@ Make 6 scenes total: 1 intro, 4 explainer steps (step 1 to 4 or 5), and 1 outro 
 Keep pill text under 6 words. Keep voiceover energetic, direct, and conversational.
 """
   resp = client.models.generate_content(
-      model="gemini-2.5-flash",
+          model="gemini-2.5-flash-lite",
       contents=prompt,
   )
   raw = resp.text.strip()
